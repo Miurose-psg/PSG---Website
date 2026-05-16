@@ -1,0 +1,205 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PSG K-pop Group</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: black;
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, #000000, #1a0010);
+    }
+
+    .hero h1 {
+      font-size: 90px;
+      color: hotpink;
+      letter-spacing: 12px;
+    }
+
+    .hero p {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #dddddd;
+    }
+
+    .btns {
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 15px;
+      background: hotpink;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .section-title {
+      text-align: center;
+      color: hotpink;
+      font-size: 45px;
+      margin-top: 60px;
+      margin-bottom: 40px;
+    }
+
+    .members {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #111111;
+      border: 1px solid hotpink;
+      border-radius: 25px;
+      width: 230px;
+      padding: 30px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .emoji {
+      font-size: 55px;
+    }
+
+    .card h3 {
+      margin-top: 15px;
+      font-size: 28px;
+    }
+
+    .card p {
+      margin-top: 10px;
+      color: #ff9fd0;
+    }
+
+    .song {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to right, #200010, #000000);
+      margin-top: 60px;
+    }
+
+    .song h2 {
+      font-size: 50px;
+      color: hotpink;
+    }
+
+    .song p {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #dddddd;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #999999;
+      border-top: 1px solid #333333;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>PSG</h1>
+    <p>The next-generation K-pop girl group with dark glam energy.</p>
+
+    <div class="btns">
+      <button onclick="window.open('https://youtube.com', '_blank')">
+        Stream Now
+      </button>
+
+      <button onclick="document.getElementById('fandom').scrollIntoView({ behavior: 'smooth' })">
+        Join Fandom
+      </button>
+    </div>
+  </section>
+
+  <h2 class="section-title">MEMBERS</h2>
+
+  <section class="members">
+    <div class="card">
+      <div class="emoji">🎤</div>
+      <h3>Miu</h3>
+      <p>Vocalist</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🖤</div>
+      <h3>Celie</h3>
+      <p>Main Dancer</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">⚡</div>
+      <h3>Ariya</h3>
+      <p>Rapper</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🎀</div>
+      <h3>Elyra</h3>
+      <p>Visual</p>
+    </div>
+  </section>
+
+  <section class="song">
+    <h2>THIS IS YOUR LAST DAY</h2>
+    <p>
+      PSG’s debut single delivers powerful vocals, cinematic beats, and mysterious dark-pop visuals.
+    </p>
+  </section>
+
+  <section id="fandom" class="song">
+    <h2>JOIN THE PSG FANDOM</h2>
+    <p>
+      Follow PSG for new music, performances, and exclusive updates from Miu, Celie, Ariya, and Elyra.
+    </p>
+
+    <div class="btns">
+      <button onclick="window.open('https://instagram.com', '_blank')">
+        Instagram
+      </button>
+
+      <button onclick="window.open('https://tiktok.com', '_blank')">
+        TikTok
+      </button>
+
+      <button onclick="window.open('https://spotify.com', '_blank')">
+        Spotify
+      </button>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 PSG Entertainment — Official Website
+  </footer>
+
+</body>
+</html>
